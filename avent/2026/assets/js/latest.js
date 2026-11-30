@@ -17,7 +17,7 @@ function buildLatestPlayer(calendar)
   thumbnail.setAttribute("src", "assets/png/present.png");
   document.getElementById("square").appendChild(thumbnail);
 
-  if(today >= new Date("2026-12-01"))
+  if(today > new Date("2026-11-30"))
   {
     let audioPlayer = document.createElement("audio");
     let audioSource = document.createElement("source");
