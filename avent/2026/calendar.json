@@ -1,0 +1,68 @@
+{
+  "year": 2026,
+  "description": "A lenticular 3D calendar. This simple effect is achieved via AI depth map estimation, pose reconstruction and interlacing tools.",
+  "baseImage": "images/PXL_20260606_203239775-4_6-stereoSBS-interlaced.tiff",
+  "songs":
+  [
+    { "ytHash": "ZNH5mvPQXRU", "shortName": "martini", "name": "Pink Martini, Ernesto Lecuona - Andalucia" },
+    { "ytHash": "QDtFDZW373g", "shortName": "hocus", "name": "Hocus Pocus - Quitte à t'aimer" },
+    { "ytHash": "bUe2hk7qOh8", "shortName": "voisine", "name": "Trine Dyrholm, Matti Kallio,... - Glor pa vinduer" },
+    { "ytHash": "h3sOwbdRi0Q", "shortName": "bourgeois", "name": "Felhur x Andro - Bourgeois jouissent" },
+    { "ytHash": "_I3ZdQ8lnWQ", "shortName": "boumboum", "name": "Planète Boum Boum - Génération boum boum" },
+
+    { "ytHash": "68QgnSg_AI8", "shortName": "virile", "name": "Suzane - Virile" },
+    { "ytHash": "t-Zu56t5u2I", "shortName": "charleville", "name": "Dawn Landes - Charleville-Mézières" },
+    { "ytHash": "R1wAXsbVlHE", "shortName": "heureux", "name": "William Sheller - Un homme heureux" },
+    { "ytHash": "D4S94E_mp3Y", "shortName": "chaconne", "name": "Bach - Chaconne en Sol mineur" },
+    { "ytHash": "bse02AUNP_o", "shortName": "italie", "name": "Lilicub - Voyage en Italie" },
+
+    { "ytHash": "f43nR8Wu_1Y", "shortName": "stupid", "name": "Robbie Williams, Nicole Kidman - Somethin' Stupid" },
+    { "ytHash": "YTKjzWXLfWk", "shortName": "badaboum", "name": "Earl - Baddabing Baddaboom" },
+    { "ytHash": "P9yIoSpWWNE", "shortName": "think", "name": "Aretha Franklin - Think" },
+    { "ytHash": "PIb6AZdTr-A", "shortName": "fun", "name": "Cyndi Lauper - Girls just want to have fun" },
+    { "ytHash": "0UdtV0tCtAQ", "shortName": "mamie", "name": "Aldebert - Super Mamie" },
+
+    { "ytHash": "wQpn095lyeM", "shortName": "phénoménal", "name": "Jul - Phénoménal" },
+    { "ytHash": "S_uftmjatZ0", "shortName": "deptq", "name": "Radical Face - Welcome Home, Son" },
+    { "ytHash": "LYAvhujK4nA", "shortName": "paroles", "name": "Dalida, Alain Delon - Paroles... paroles..." },
+    { "ytHash": "LTp6zPNSF-g", "shortName": "demain", "name": "Fabulous Trobadors - Demain, demain" },
+    { "ytHash": "q0hyYWKXF0Q", "shortName": "dance", "name": "Tones and I - Dance Monkey" },
+
+    { "ytHash": "x9WO2ieJMYk", "shortName": "panjabi", "name": "Panjabi MC - Mundian To Bach Ke" },
+    { "ytHash": "_IcH8afC_D8", "shortName": "yamore", "name": "MoBlack - Yamore" },
+    { "ytHash": "G0PywyjnXTg", "shortName": "salegosse", "name": "Mohand Baha - Sale gosse" },
+    { "ytHash": "nIO-UGpbEg0", "shortName": "pile", "name": "Mauvais Djo, Kano Choir - Pilé (Gospel)" },
+    { "ytHash": "PmzxG9kdZhM", "shortName": "yourbody", "name": "Michael Zager Band - Let's All Chant" }
+  ],
+  "puzzle":
+  [
+    { "pieceLetter": "w", "rotation": 180 },
+    { "pieceLetter": "t", "rotation": 90 },
+    { "pieceLetter": "a", "rotation": 180 },
+    { "pieceLetter": "d", "rotation": 90 },
+    { "pieceLetter": "x", "rotation": 90 },
+
+    { "pieceLetter": "b", "rotation": 90 },
+    { "pieceLetter": "e", "rotation": 90 },
+    { "pieceLetter": "u", "rotation": 270 },
+    { "pieceLetter": "p", "rotation": 270 },
+    { "pieceLetter": "h", "rotation": 180 },
+
+    { "pieceLetter": "v", "rotation": 0 },
+    { "pieceLetter": "r", "rotation": 90 },
+    { "pieceLetter": "s", "rotation": 270 },
+    { "pieceLetter": "q", "rotation": 0 },
+    { "pieceLetter": "n", "rotation": 180 },
+
+    { "pieceLetter": "k", "rotation": 0 },
+    { "pieceLetter": "o", "rotation": 0 },
+    { "pieceLetter": "m", "rotation": 270 },
+    { "pieceLetter": "f", "rotation": 180 },
+    { "pieceLetter": "i", "rotation": 0 },
+
+    { "pieceLetter": "j", "rotation": 270 },
+    { "pieceLetter": "l", "rotation": 0 },
+    { "pieceLetter": "g", "rotation": 180 },
+    { "pieceLetter": "c", "rotation": 270 }
+  ]
+}
