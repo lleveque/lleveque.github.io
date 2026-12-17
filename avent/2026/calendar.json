@@ -36,33 +36,34 @@
   ],
   "puzzle":
   [
-    { "pieceLetter": "w", "rotation": 180 },
-    { "pieceLetter": "t", "rotation": 90 },
-    { "pieceLetter": "a", "rotation": 180 },
-    { "pieceLetter": "d", "rotation": 90 },
-    { "pieceLetter": "x", "rotation": 90 },
+    { "pieceLetter": "p", "rotation": 0 },
+    { "pieceLetter": "b", "rotation": 0 },
+    { "pieceLetter": "d", "rotation": 0 },
+    { "pieceLetter": "x", "rotation": 0 },
 
-    { "pieceLetter": "b", "rotation": 90 },
-    { "pieceLetter": "e", "rotation": 90 },
-    { "pieceLetter": "u", "rotation": 270 },
-    { "pieceLetter": "p", "rotation": 270 },
-    { "pieceLetter": "h", "rotation": 180 },
-
-    { "pieceLetter": "v", "rotation": 0 },
-    { "pieceLetter": "r", "rotation": 90 },
-    { "pieceLetter": "s", "rotation": 270 },
+    { "pieceLetter": "c", "rotation": 0 },
+    { "pieceLetter": "t", "rotation": 0 },
+    { "pieceLetter": "e", "rotation": 0 },
     { "pieceLetter": "q", "rotation": 0 },
-    { "pieceLetter": "n", "rotation": 180 },
 
-    { "pieceLetter": "k", "rotation": 0 },
-    { "pieceLetter": "o", "rotation": 0 },
-    { "pieceLetter": "m", "rotation": 270 },
-    { "pieceLetter": "f", "rotation": 180 },
-    { "pieceLetter": "i", "rotation": 0 },
-
-    { "pieceLetter": "j", "rotation": 270 },
+    { "pieceLetter": "a", "rotation": 0 },
     { "pieceLetter": "l", "rotation": 0 },
-    { "pieceLetter": "g", "rotation": 180 },
-    { "pieceLetter": "c", "rotation": 270 }
+    { "pieceLetter": "o", "rotation": 0 },
+    { "pieceLetter": "v", "rotation": 0 },
+
+    { "pieceLetter": "s", "rotation": 0 },
+    { "pieceLetter": "u", "rotation": 0 },
+    { "pieceLetter": "h", "rotation": 0 },
+    { "pieceLetter": "r", "rotation": 0 },
+
+    { "pieceLetter": "w", "rotation": 0 },
+    { "pieceLetter": "m", "rotation": 0 },
+    { "pieceLetter": "i", "rotation": 0 },
+    { "pieceLetter": "k", "rotation": 0 },
+
+    { "pieceLetter": "n", "rotation": 0 },
+    { "pieceLetter": "f", "rotation": 0 },
+    { "pieceLetter": "g", "rotation": 0 },
+    { "pieceLetter": "j", "rotation": 0 }
   ]
 }
