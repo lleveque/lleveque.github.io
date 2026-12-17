@@ -94,6 +94,7 @@ function buildCells(calendar)
       })
 
     document.getElementById("calendar").appendChild(cell);
+    // document.getElementById("latest").style.visibility = "visible";
 
   //   const pointerDrag = (cell) => {
 
