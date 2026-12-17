@@ -139,7 +139,7 @@ a {
   max-width: 100%;
   /*margin: 1rem auto;*/
   touch-action: none;
-  filter:blur(7px);
+  /*filter:blur(7px);*/
 }
 
 #square-container {
@@ -162,12 +162,13 @@ a {
   #square {
     filter: drop-shadow(0px 0px 8px #000);
     aspect-ratio: 1;
+    transform: scaleX(-1);
     width: 100%;
     opacity: 0%;
     transition: all 0.5s cubic-bezier(0.71, 0.5, 0.14, 1.03);
 
     img {
-      filter: blur(20px);
+      /*filter: blur(20px);*/
     }
   }
 }

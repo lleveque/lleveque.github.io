@@ -16,7 +16,7 @@ function buildLatestPlayer(calendar)
   dayString = upperBound.toString().padStart(2,'0');
 
   let thumbnail = document.createElement("img");
-  thumbnail.setAttribute("src", "assets/png/" + dayString + "-" + calendar.songs[upperBound-1].shortName + ".png");
+  thumbnail.setAttribute("src", "assets/png/" + dayString + "-" + calendar.songs[upperBound-1].shortName + "-thumbnail.png");
   // thumbnail.setAttribute("src", "assets/png/present.png");
   document.getElementById("square").appendChild(thumbnail);
 
